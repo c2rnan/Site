@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Empório do Bolo - Lojas</title>
+	<link rel="stylesheet" href="stylelj.css">
+</head>
+
+<body>
+
+	<header>
+		<nav>
+			<!-- LOGO -->
+			<div class="logo">
+				<a href="index.html">
+					<img src="/logo_emporio.png" alt="Empório do Bolo">
+				</a>
+			</div>
+
+			<!-- MENU -->
+			<ul class="menu">
+				<li><a href="index.html">Início</a></li>
+				<li><a href="sobre.html">Sobre Nós</a></li>
+				<li><a href="lojas.html">Lojas</a></li>
+				<li><a href="sabores.html">Sabores</a></li>
+				<li><a href="contato.html">Contato</a></li>
+			</ul>
+		</nav>
+	</header>
+	<div class="texto">
+		<br>
+		<br>
+		<h1><br>LOJAS<br>EMPÓRIO DO BOLO</h1>
+		<p class="subtexto">
+			ENTREGAMOS PARA<br>
+			TODA BRASILIA<br>
+			<span>100% Caseiro</span>
+		</p>
+	</div>
+
+	<svg aria-hidden="true" width="0" height="0">
+		<filter id="pixelate" x="0" y="0">
+			<feFlood x="4" y="4" height="2" width="2" />
+			<feComposite width="10" height="10" />
+			<feTile result="a" />
+			<feComposite in="SourceGraphic" in2="a" operator="in" />
+			<feMorphology operator="dilate" radius="5" />
+		</filter>
+	</svg>
+
+	<main>
+		<ul class="gallery">
+			<li>
+				<figure>
+					<div class="image__container">
+						<img src="/loja_ceilandia.jpg" alt="Loja Ceilândia" />
+					</div>
+					<figcaption>
+						Loja Ceilândia
+					</figcaption>
+					<!-- Checkbox invisível -->
+					<input type="checkbox" id="toggle-bloco1" class="toggle-bloco">
+
+					<!-- Botão "Ver mais / Ocultar" -->
+					<label for="toggle-bloco1" class="botao-ver-mais">🔍︎Ver mais...</label>
+
+					<!-- Bloco completo (só aparece quando clicar) -->
+					<div class="bloco-local">
+						<div class="endereco">
+							<h2>QNM 2 - Ceilândia Center, Brasília - DF</h2>
+						</div>
+						<br>
+						<div class="horario">
+							<h3>Seg a Sex: 8h às 18h</h3>
+						</div>
+						<br>
+						<div class="local">
+							<iframe
+								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30709.85919971781!2d-48.14466042568357!3d-15.818058099999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935bcd5ba0f5ab5b%3A0xd86953991274503!2sEmp%C3%B3rio%20do%20bolo!5e0!3m2!1spt-BR!2sbr!4v1761540951601!5m2!1spt-BR!2sbr"
+								width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+								referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+					</div>
+					</div>
+				</figure>
+			</li>
+			<li>
+				<figure>
+					<div class="image__container">
+						<img src="/loja_taguatinga.jpg" alt="Loja Taguatinga" />
+					</div>
+					<figcaption>
+						Loja Taguatinga
+					</figcaption>
+					<!-- Checkbox invisível -->
+					<input type="checkbox" id="toggle-bloco2" class="toggle-bloco">
+
+					<!-- Botão "Ver mais / Ocultar" -->
+					<label for="toggle-bloco2" class="botao-ver-mais">🔍︎Ver mais...</label>
+
+					<!-- Bloco completo (só aparece quando clicar) -->
+					<div class="bloco-local">
+						<div class="endereco">
+							<h2>QNB10 - Taguatinga, Brasília - DF</h2>
+						</div>
+						<br>
+						<div class="horario">
+							<h3>Seg a Sex: 8h às 20h</h3>
+						</div>
+						<br>
+						<div class="local">
+							<iframe
+								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7676.948011300516!2d-48.06499940461059!3d-15.831665367365924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a32dfb7ea7df1%3A0x778a0d795aed529!2sEmp%C3%B3rio%20do%20Bolo%20QNB%2010!5e0!3m2!1spt-BR!2sbr!4v1761540075591!5m2!1spt-BR!2sbr"
+								width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+								referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+					</div>
+					</div>
+				</figure>
+			</li>
+			<li>
+				<figure>
+					<div class="image__container">
+						<img src="/loja_samambaia.jpg" alt="Loja Samambaia" />
+					</div>
+					<figcaption>
+						Loja Samambaia
+					</figcaption>
+					<!-- Checkbox invisível -->
+					<input type="checkbox" id="toggle-bloco3" class="toggle-bloco">
+
+					<!-- Botão "Ver mais / Ocultar" -->
+					<label for="toggle-bloco3" class="botao-ver-mais">🔍︎Ver mais...</label>
+
+					<!-- Bloco completo (só aparece quando clicar) -->
+					<div class="bloco-local">
+						<div class="endereco">
+							<h2>QS 112 - Samambaia, Brasília - DF</h2>
+						</div>
+						<br>
+						<div class="horario">
+							<h3>Seg a Sex: 8h às 20h</h3>
+						</div>
+						<br>
+						<div class="local">
+							<iframe
+								src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d61404.38514091823!2d-48.0860746!3d-15.8684674!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a2d4fbc264869%3A0xf45bf384d2d963c7!2sEmp%C3%B3rio%20do%20Bolo!5e0!3m2!1spt-BR!2sbr!4v1761539864177!5m2!1spt-BR!2sbr"
+								width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+								referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+					</div>
+					</div>
+				</figure>
+			</li>
+			<li>
+				<figure>
+					<div class="image__container">
+						<img src='/loja_aguasclaras.jpg' alt='Loja Aguas Claras' />
+					</div>
+					<figcaption>
+						Loja Aguás Claras
+					</figcaption>
+					<!-- Checkbox invisível -->
+					<input type="checkbox" id="toggle-bloco4" class="toggle-bloco">
+
+					<!-- Botão "Ver mais / Ocultar" -->
+					<label for="toggle-bloco4" class="botao-ver-mais">🔍︎Ver mais...</label>
+
+					<!-- Bloco completo (só aparece quando clicar) -->
+					<div class="bloco-local">
+						<div class="endereco">
+							<h2>Av. da Castanheiras, 508 - Aguás Claras, Brasília - DF</h2>
+						</div>
+						<br>
+						<div class="horario">
+							<h3>Seg a Sex: 7h às 20h</h3>
+						</div>
+						<br>
+						<div class="local">
+							<iframe
+								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.4329465854057!2d-48.015084123979115!3d-15.83382652392904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a3351b26013c5%3A0xe4734f5dcd9feb28!2sEmp%C3%B3rio%20do%20Bolo%20-%20Posto%20Petrobr%C3%A1s!5e0!3m2!1spt-BR!2sbr!4v1761541085797!5m2!1spt-BR!2sbr"
+								width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+								referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+					</div>
+					</div>
+				</figure>
+			</li>
+		</ul>
+	</main>

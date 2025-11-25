@@ -1,0 +1,160 @@
+header {
+  background-color: red;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 300px;
+}
+
+.logo img {
+  height: 70px;         /* tamanho da logo */
+  width: auto;
+  border-radius: 40px;
+}
+
+.menu {
+  list-style: none;      /* remove os pontos da lista */
+  display: flex;
+  gap: 25px;             /* espaço entre os links */
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: yellow;        /* muda de cor ao passar o mouse */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: red; 
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  background: red;
+  color: #000000;
+  flex-wrap: wrap;
+}
+
+.image-container {
+  flex: 1;
+  text-align: center;
+  
+}
+
+.foto {
+  width: 500px;
+  border-radius: 20px;
+  border: 10px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 0px ;
+  transition: transform 1s ease;
+  transform: scale(1.1); /* Increases size by 10% */
+}
+
+.texto {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+}
+
+.texto h1 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 3rem;
+  line-height: 1.1;
+  text-shadow: 3px 3px 0 #fff;
+}
+
+.subtexto {
+  margin-top: 30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  letter-spacing: 2px;
+}
+
+.subtexto span {
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* ======= ONDAS GIRATÓRIAS ======= */
+section {
+  position: relative;
+  width: 100%;
+  height: 150px; /* altura da área da onda */
+  overflow: hidden;
+  background: red;
+}
+
+.wave {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+}
+
+.wave span {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 200%;
+  height: 200%;
+  transform-origin: center;
+  border-radius: 40%;
+  opacity: 0.6;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  font-size: 4em;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+/* Ondas individuais (mantendo suas cores e animações) */
+.wave span:nth-child(1) {
+  background: red;
+  animation: animate 5s linear infinite;
+}
+
+.wave span:nth-child(2) {
+  background: rgba(255, 255, 255, 0.3);
+  animation: animate 10s linear infinite;
+}
+
+.wave span:nth-child(3) {
+  background: rgba(20, 20, 20, 0.3);
+  animation: animate 15s linear infinite;
+}
+
+/* Animação */
+@keyframes animate {
+  0% {
+    transform: translate(-50%, -75%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -75%) rotate(360deg);
+  }
+}

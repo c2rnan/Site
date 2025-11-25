@@ -1,0 +1,188 @@
+/* RESET GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: red;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  width: 100%;
+  background-color: red;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 300px;
+}
+
+/* ===== LOGO ===== */
+.logo img {
+  width: 70px;
+  height: auto;
+  border-radius: 40px;
+}
+
+/* ===== MENU ===== */
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  color: yellow;
+}
+
+.texto h1 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 5rem;
+  line-height: 1;
+  text-align: center;
+  text-shadow: 3px 3px 0 #fff;
+  color: black;
+}
+
+.subtexto {
+  margin-top: 30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  text-align: center;
+  color: black;
+}
+
+.subtexto span {
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* ===== GALERIA ===== */
+main {
+  padding-top: 130px; /* evita que o conteúdo suba sob o header fixo */
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.image__container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+  border: 7px solid white;
+}
+
+.image__container img:hover {
+  transform: scale(1.05);
+  border: 5px solid yellow;
+  filter: blur(0.8px);
+}
+
+figcaption {
+  text-align: center;
+  font-family:  'monospace';
+  font-size: 30px;
+  margin-top: 8px;
+  color: whitesmoke;
+  text-shadow: 0.5px 0.5px 0 #222222;
+  
+}
+
+.toggle-mapa {
+    display: none;
+}
+.local.mapa-escondido {
+    display: none; 
+}
+
+.toggle-mapa:checked ~ .mapa-escondido {
+    display: block; /* O mapa reaparece */
+}
+
+.toggle-mapa:checked ~ .botao-ver-mais {
+    font-size: 0; /* Esconde o texto "Ver Mapa..." */
+}
+
+/* Adiciona o novo texto "Ocultar Mapa" usando o pseudoelemento ::after */
+.toggle-mapa:checked ~ .botao-ver-mais::after {
+    font-size: 16px; /* Volta o tamanho da fonte para o texto aparecer */
+}
+
+/* Garante que o texto 'Ver Mapa...' apareça quando desmarcado */
+.toggle-mapa ~ .botao-ver-mais::after {
+    font-size: 16px;
+}
+/* 1. Esconde o checkbox real */
+.toggle-bloco {
+  display: none;
+}
+
+/* 2. Estilo do botão */
+.botao-ver-mais {
+  display: block;
+  text-align: center;
+  cursor: pointer;
+  color: whitesmoke;
+  font-weight: bold;
+  text-decoration: underline;
+  margin: 10px auto;
+}
+
+/* 3. Esconde o bloco por padrão */
+.bloco-local {
+  display: none; /* invisível até clicar */
+  border: 2px solid #880303;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 400px;
+  background-color: #ff0000;
+  box-shadow: 0 2px 8px rgb(5, 5, 5);
+}
+
+/* 4. Quando o checkbox for marcado, o bloco aparece */
+.toggle-bloco:checked ~ .bloco-local {
+  display: block;
+}
+
+/* Estilo interno do conteúdo */
+.endereco h2,
+.horario h3{
+  text-align: left;
+  color: white;
+  font-family: monospace;
+}
+
+.bloco-local iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+  border-radius: 8px;
+}

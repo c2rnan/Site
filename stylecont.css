@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: white;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 300px;
+}
+
+/* ===== LOGO ===== */
+.logo img {
+  width: 70px;
+  height: auto;
+  border-radius: 40px;
+}
+
+/* ===== MENU ===== */
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  color: rgb(255, 0, 0);
+}
+
+.texto h1 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 5rem;
+  line-height: 1;
+  text-align: center;
+  text-shadow: 3px 3px 0 #f30000;
+  color: black;
+}
+
+.subtexto {
+  margin-top: 30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  text-align: center;
+  color: black;
+}
+
+.subtexto span {
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.block {
+  width: 570px;
+  height: 730px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background: #FFE4E4;
+}
+
+.block-name {
+  /*Nome*/
+  width: 480px;
+  height: 70px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  opacity: 0.7;
+  background: #FFF;
+  color: #000;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  opacity: 0.7;
+  text-align: left;
+}
+
+.block-email {
+  /*Email*/
+  color: #000;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  opacity: 0.7;
+  text-align: left;
+  width: 480px;
+  height: 70px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  opacity: 0.7;
+  background: #FFF;
+}
+
+.block-tel {
+  /*Telefone*/
+  color: #000;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  opacity: 0.7;
+  text-align: left;
+  width: 480px;
+  height: 70px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  opacity: 0.7;
+  background: #FFF;
+}
+
+.block-ass {
+  /*Assunto*/
+  color: #000;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  opacity: 0.7;
+  text-align: left;
+  width: 480px;
+  height: 70px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  opacity: 0.7;
+  background: #FFF;
+}
+
+.block-desc {
+  /*Descrição*/
+  width: 480px;
+  height: 150px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #FFF;
+  color: #000;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  opacity: 0.7;
+  text-align: left;
+}
+
+.block-enviar {
+  /*Enviar*/
+  width: 175px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #E6B640;
+  color: #000;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
